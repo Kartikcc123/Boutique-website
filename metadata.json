@@ -1,0 +1,6 @@
+{
+  "name": "Maison Valen",
+  "description": "Dynamic luxury boutique e-commerce platform with no-code visual website builder, theme editor, integrated CRM, Three.js 3D atelier, Google Maps flagship locator, and Gemini AI Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
